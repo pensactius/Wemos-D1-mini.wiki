@@ -8,7 +8,11 @@ Muy sencillo de manejar y se programa directamente desde el pluggin IDE de Ardui
 
 Para programar la Wemos  D1 mini necesitarás instalar el plugin ESP8266 de Arduino:
 
-* 
+* En el editor de _Arduino_ abrimos el menú _Archivo/Preferencias_
+
+![](Wemos-D1-mini/assets/Preferencias Arduino.PNG)
+
+![](Wemos-D1-mini/assets/Preferencias Arduino.PNG)
 *
 *
 *

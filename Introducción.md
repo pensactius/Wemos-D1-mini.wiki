@@ -35,3 +35,9 @@ Dependiendo de la conexión a Internet que tengasa el proceso puede tardar un po
 * Una vez instalado el plugin de la ESP8266 aparecerá la placa Wemos D1 mini en la sección _Herramientas/Placa:_
 
 ![](https://github.com/pensactius/Wemos-D1-mini/blob/master/assets/Seleccion_Placa.PNG)
+
+* No te olvides de seleccionar el puerto donde está conectada la placa:
+
+![](https://github.com/pensactius/Wemos-D1-mini/blob/master/assets/Seleccion_Puerto.PNG)
+
+Puedes observar las diferentes opciones que hay disponibles relacionadas con la placa, como por ejemplo la velocidad de reloj -CPU Frequency: "80 MHz"- o la velocidad de subida para cargar los programas -__Upload Speed: "921600"__-. Por el momento no entraremos en estos detalles.

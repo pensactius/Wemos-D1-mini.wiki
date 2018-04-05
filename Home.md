@@ -17,7 +17,7 @@ digitalWrite (7, HIGH)
 
 No estarás activando el pin D7. Para saber qué pin hay que poner en el código deberás consultar la siguiente imagen:
 
-<img src=https://github.com/pensactius/IOT-Wemos-D1-mini/blob/master/assets/esp8266/Wemos_Pinout.jpg width=100% height=100%>
+<img src=https://github.com/pensactius/IOT-Wemos-D1-mini/blob/master/assets/esp8266/Wemos_Pinout.jpg width="100%" height="100%">
 
 Como se puede ver en la figura el pin __D7__ corresponde al pin Arduino __13__. Por lo tanto, para activar el pin D7 deberás escribir:
 

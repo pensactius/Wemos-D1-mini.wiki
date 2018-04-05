@@ -1,1 +1,1 @@
-Welcome to the Wemos-D1 wiki!
+Te recomendamos que empieces por la [[Introducción|Introducción]]

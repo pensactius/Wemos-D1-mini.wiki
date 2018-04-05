@@ -15,7 +15,7 @@ Aunque la Wemos D1 mini se puede programar directamente con Arduino usando prác
 digitalWrite (7, HIGH)
 ```
 
-No estarás activando en pin D7. Para saber qué pin hay que poner en el código deberás consultar la siguiente imagen:
+No estarás activando el pin D7. Para saber qué pin hay que poner en el código deberás consultar la siguiente imagen:
 
 ![](https://github.com/pensactius/IOT-Wemos-D1-mini/blob/master/assets/esp8266/Wemos_Pinout.jpg)
 

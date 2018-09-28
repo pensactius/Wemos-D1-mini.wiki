@@ -19,7 +19,7 @@ No estarás activando el pin D7. Para saber qué pin hay que poner en el código
 
 <img src="https://github.com/pensactius/IOT-Wemos-D1-mini/blob/master/assets/esp8266/Wemos_Pinout.jpg" width="950">
 
-Información Complementaria:
+Información Complementaria (fuente: https://steve.fi/Hardware/d1-pins/)
 
 ## I2C
 I2C can be used to connect up to 127 nodes via a bus that only requires two data wires, known as SDA and SCL.
@@ -36,7 +36,8 @@ MOSI => D7
 
 ## Complete Pinout
 
-|Pin	|Function	|ESP-8266 Pin
+|Pin	|Function	|ESP-8266 Pin|
++-------+---------------+------------+
 TX	TXD	TXD
 RX	RXD	RXD
 A0	Analog input, max 3.3V input	A0
